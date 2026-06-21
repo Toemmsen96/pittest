@@ -1,5 +1,5 @@
 {
-  "model": "claude-opus-4-8",
+  "model": "qwen2.5-coder:7b",
   "out_dir": "build",
   "backend": "ollama"
 }
